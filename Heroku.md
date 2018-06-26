@@ -60,6 +60,6 @@ heroku ps:scale worker=1 -a <app_name>
 Again, replace *<app_name>* with your app's name on Heroku.
 
 And it should be done. Go to [Heroku](https://heroku.com), choose your app -> More -> View logs and see if it worked.
-
+Something like https://dashboard.heroku.com/apps/<app-name>/logs
 # How do I upload new version of SaliensAuto to Heroku?
 In case there is a new version of SaliensAuto come out and you want to update it to Heroku, you have to remove the folder *SaliensAuto* in *C:\\* and redo from Step 3 onward.
