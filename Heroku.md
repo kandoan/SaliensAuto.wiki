@@ -7,6 +7,14 @@ Heroku allows us to run Java program on it as well. Although they only allow you
 
 With Heroku, you can keep the program running 24/24 without having to keep your own PC on. Because Heroku will run it for us on their machines.
 
+# WARNING
+Your Heroku account may get banned by doing this. 
+
+I haven't got any report about account suspended from anybody using this program. But many other scripts with similar functions as us have their users' heroku account suspended. 
+
+I'm still using this on Heroku just fine. But still I can't ensure your Heroku account's safeness.
+
+
 # Take notes
 This guide is best for window user. Because I only know windows' commands.
 
